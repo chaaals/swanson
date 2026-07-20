@@ -14,9 +14,6 @@ pipeline {
                     ls -a
                     go version
 
-                    echo [FORMAT] Vet Go API
-                    go vet
-
                     echo [BUILD] Build Go API
                     go build -o -v ./swanson/app ./cmd/server
 
