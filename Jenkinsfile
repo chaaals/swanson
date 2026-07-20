@@ -2,9 +2,18 @@ pipeline {
     agent any
 
     stages {
-        stage('hello-world') {
+        stage('Build') {
+            agent {
+                docker {
+                    image 'golang:1.26'
+                    reuseNode true
+                }
+            }
             steps {
-                echo 'hello world, swanson ci'
+                sh '''
+                    ls -a
+                    go version
+                '''
             }
         }
     }
