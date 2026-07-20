@@ -15,7 +15,7 @@ pipeline {
                     go version
 
                     echo [BUILD] Build Go API
-                    go build -o -v ./swanson/app ./cmd/server
+                    go build -v -o ./swanson/app ./cmd/server
 
                     echo [TEST] Test Go API
                     go test
